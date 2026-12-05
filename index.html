@@ -32,14 +32,15 @@
     <link rel="preload" as="image" href="/images/454-2098-image-298.png" />
     <link rel="preload" as="image" href="/images/454-2100-image-263.png" />
     <style>html,body{background:#f6f6f6;margin:0}</style>
-    <script type="module" crossorigin src="/assets/index-DAl7zLkc.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B6ut-6ye.css">
+    <script type="module" crossorigin src="/assets/index-B0kP0bKH.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/click-burst-0-FDi6YC.js">
+    <link rel="stylesheet" crossorigin href="/assets/click-burst-BzueoIsk.css">
   </head>
   <body>
     <header class="topbar" aria-label="Основная навигация">
       <nav class="topbar__tabs">
         <a class="tab tab--active" href="/" aria-current="page">Main</a>
-        <a class="tab" href="#" data-placeholder="true">focus</a>
+        <a class="tab" href="/focus/">focus</a>
         <a class="tab" href="#" data-placeholder="true">aukus 5</a>
         <a class="tab" href="#" data-placeholder="true">gonkus</a>
         <a class="tab" href="#" data-placeholder="true">reyohoho</a>
@@ -109,6 +110,13 @@
             />
             <span class="hero__eye-tint" aria-hidden="true"></span>
           </div>
+
+          <img
+            class="hero__player-scribble"
+            src="/svg/509-607-player-scribble.svg"
+            alt=""
+            draggable="false"
+          />
 
           <section class="music" aria-label="Музыкальный плеер">
             <span class="music__progress" aria-hidden="true"></span>
@@ -224,6 +232,24 @@
     <div class="scrollbar" id="scrollbar" aria-hidden="true">
       <div class="scrollbar__thumb" id="scrollbar-thumb"></div>
     </div>
+
+    <svg class="inkbleed-defs" aria-hidden="true" focusable="false" width="0" height="0">
+      <defs>
+        <filter id="inkbleed-goo" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="blur" />
+          <feColorMatrix
+            in="blur"
+            type="matrix"
+            values="1 0 0 0 0
+                    0 1 0 0 0
+                    0 0 1 0 0
+                    0 0 0 40 -15"
+            result="goo"
+          />
+          <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+        </filter>
+      </defs>
+    </svg>
 
   </body>
 </html>

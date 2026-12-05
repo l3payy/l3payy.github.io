@@ -1,91 +1,538 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Focus — new tab extension</title>
-<meta name="description" content="Focus is a Chrome new tab extension for sites, folders, themes, a Cloud board and optional local backups.">
-<style>
-  :root { color-scheme: dark; --bg:#191919; --panel:#232323; --line:#3B3B3B; --text:#FFFFFF; --muted:#B3B3B3; --accent:#FFD3E0; }
-  * { box-sizing: border-box; }
-  html, body { margin:0; min-height:100%; background:var(--bg); color:var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
-  body { line-height:1.6; }
-  a { color:var(--accent); text-underline-offset:3px; }
-  .wrap { width:min(920px, calc(100% - 40px)); margin:0 auto; padding:32px 0 64px; }
-  header { display:flex; align-items:center; gap:14px; padding:12px 0 36px; }
-  .mark { width:44px; height:44px; border-radius:14px; display:grid; place-items:center; background:var(--panel); border:1px solid var(--line); font-weight:800; font-size:22px; color:var(--accent); }
-  .brand { font-size:22px; font-weight:800; letter-spacing:-0.02em; }
-  .brand small { display:block; font-size:12px; font-weight:500; color:var(--muted); letter-spacing:0; }
-  h1 { font-size:clamp(34px, 6vw, 58px); line-height:1.05; letter-spacing:-0.045em; margin:0 0 18px; max-width:760px; }
-  h2 { font-size:24px; letter-spacing:-0.02em; margin:40px 0 12px; }
-  p, li { color:var(--muted); }
-  .lead { font-size:19px; max-width:720px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:14px; margin-top:18px; }
-  .card { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:20px; }
-  .card h3 { margin:0 0 8px; font-size:17px; color:var(--text); }
-  .card p { margin:0; font-size:15px; }
-  .pill { display:inline-block; margin:0 8px 8px 0; padding:6px 10px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font-size:13px; }
-  .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
-  .btn { display:inline-flex; align-items:center; justify-content:center; min-height:42px; padding:0 16px; border-radius:12px; border:1px solid var(--line); background:var(--panel); color:var(--text); text-decoration:none; font-weight:650; font-size:14px; }
-  .btn.primary { background:var(--accent); color:#191919; border-color:var(--accent); }
-  .note { border-left:3px solid var(--accent); padding:14px 16px; background:var(--panel); border-radius:0 12px 12px 0; margin:18px 0; }
-  footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
-  code { color:var(--text); background:var(--panel); padding:2px 6px; border-radius:6px; }
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header>
-    <div class="mark" aria-hidden="true">F</div>
-    <div class="brand">Focus <small>New tab extension for Chrome</small></div>
-  </header>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Фокус</title>
+    <meta
+      name="description"
+      content="Фокус — стартовая страница браузера, которая разделяет работу, ежедневную рутину и заметки на три пространства."
+    />
+    <script>
+      document.documentElement.style.setProperty(
+        '--scale',
+        String(Math.min(1, window.innerWidth / 1920)),
+      );
+    </script>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link
+      rel="preload"
+      href="/fonts/DirtyStains.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/MursGothic-MassiveBlackItalic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/Gulp-Regular.otf"
+      as="font"
+      type="font/otf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/golos.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" as="image" href="/focus/full/logo-focus-277.svg" />
+    <link rel="preload" as="image" href="/focus/malevich-cover.jpg" />
+    <style>html,body{background:#eaeae6;margin:0}</style>
+    <script type="module" crossorigin src="/assets/index-z10wEa2W.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/click-burst-0-FDi6YC.js">
+    <link rel="stylesheet" crossorigin href="/assets/click-burst-BzueoIsk.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DSmAcwNR.css">
+  </head>
+  <body class="page-focus">
+    <header class="topbar" aria-label="Основная навигация">
+      <nav class="topbar__tabs">
+        <a class="tab" href="/">Main</a>
+        <a class="tab tab--active" href="/focus/" aria-current="page">focus</a>
+        <a class="tab" href="#" data-placeholder="true">aukus 5</a>
+        <a class="tab" href="#" data-placeholder="true">gonkus</a>
+        <a class="tab" href="#" data-placeholder="true">reyohoho</a>
+        <a class="tab" href="#" data-placeholder="true">other</a>
+        <a class="tab" href="#" data-placeholder="true">social</a>
+      </nav>
+      <div class="topbar__fill" aria-hidden="true"></div>
+      <span class="tab tab--dash" aria-hidden="true">———</span>
+    </header>
 
-  <main>
-    <h1>Focus — a calmer new tab for the sites you actually use.</h1>
-    <p class="lead">Focus is a Chrome extension that replaces the new tab page with three spaces: <strong>Focus</strong> for a small set of daily sites, <strong>Focus+</strong> for a larger grid with folders, and <strong>Cloud</strong> for notes, images and drawings.</p>
+    <div class="viewport" id="viewport">
+      <main class="page page--focus" id="page">
+        <h1 class="sr-only">Фокус — стартовая страница браузера</h1>
 
-    <div class="links">
-      <a class="btn primary" href="https://chromewebstore.google.com/detail/ocmkoiiknjiabbgkgkkfjdnnoblepckp">Install from Chrome Web Store</a>
-      <a class="btn" href="/PRIVACY-1.7">Privacy Policy</a>
-      <a class="btn" href="/focus/terms.html">Terms of Service</a>
-      <a class="btn" href="https://github.com/l3payy/Focus">GitHub</a>
+        <img
+          class="focus-logo"
+          src="/focus/full/logo-focus-277.svg"
+          alt="Фокус"
+          draggable="false"
+        />
+
+        <p class="focus-tagline">
+          — ужасное внимание к деталям<br />
+          лишь для того, чтобы их не замечать
+        </p>
+
+        <p class="focus-intro">
+          Представьте что новая вкладка браузера<br />
+          может быть удобным инструментов<br />
+          а не глупой заглушкой с парочкой сайтов?
+        </p>
+
+        <div class="hero-buttons">
+          <a
+            class="focus-btn"
+            href="https://chromewebstore.google.com/detail/focus/ocmkoiiknjiabbgkgkkfjdnnoblepckp"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              class="focus-btn__icon"
+              src="/focus/full/chrome.png"
+              alt=""
+              draggable="false"
+            />
+            <span class="focus-btn__label">Chrome Web Store</span>
+          </a>
+          <a
+            class="focus-btn"
+            href="https://github.com/l3payy/Focus"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              class="focus-btn__icon"
+              src="/focus/full/github-32.svg"
+              alt=""
+              draggable="false"
+            />
+            <span class="focus-btn__label">Git Hub</span>
+          </a>
+        </div>
+
+        <div class="stack-card stack-card--273" aria-hidden="true">
+          <img src="/focus/full/hero-strip-273.png" alt="" draggable="false" />
+        </div>
+        <div class="stack-card stack-card--271" aria-hidden="true">
+          <img src="/focus/full/hero-strip-271.png" alt="" draggable="false" />
+        </div>
+        <div class="stack-card stack-card--310" aria-hidden="true">
+          <img src="/focus/full/hero-strip-310.png" alt="" draggable="false" />
+        </div>
+
+        <div class="focus-demo">
+          <img
+            class="focus-demo__bg"
+            src="/focus/malevich-cover.jpg"
+            alt=""
+            draggable="false"
+          />
+
+          <div class="focus-island" aria-label="Сайты">
+            <a
+              class="focus-site"
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+              title="YouTube"
+              style="--site-bg: #ffffff; --icon-scale: 0.7885"
+            >
+              <img src="/focus/favicons/youtube.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://www.twitch.tv/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Twitch"
+              title="Twitch"
+              style="--site-bg: #ffffff; --icon-scale: 0.8077"
+            >
+              <img src="/focus/favicons/twitch.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://l3payy.github.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="l3payy.github.io"
+              title="l3payy.github.io"
+              style="--site-bg: #000000; --icon-scale: 0.8462"
+            >
+              <img src="/focus/icons/l3payy.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://claude.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Claude"
+              title="Claude"
+              style="--site-bg: #ffeadc; --icon-scale: 0.7692"
+            >
+              <img src="/focus/favicons/claude.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://www.kinopoisk.ru/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Кинопоиск"
+              title="Кинопоиск"
+              style="--site-bg: #000000; --icon-scale: 1"
+            >
+              <img src="/focus/favicons/kinopoisk.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://music.yandex.ru/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Яндекс Музыка"
+              title="Яндекс Музыка"
+              style="--site-bg: #000000; --icon-scale: 1"
+            >
+              <img src="/focus/favicons/yandex-music.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://telegram.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram"
+              title="Telegram"
+              style="--site-bg: #ffffff; --icon-scale: 0.8077"
+            >
+              <img src="/focus/favicons/telegram.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://open.spotify.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Spotify"
+              title="Spotify"
+              style="--site-bg: #000000; --icon-scale: 0.7692"
+            >
+              <img src="/focus/favicons/spotify.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://www.notion.so/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Notion"
+              title="Notion"
+              style="--site-bg: #ffffff; --icon-scale: 1"
+            >
+              <img src="/focus/favicons/notion.png" alt="" draggable="false" />
+            </a>
+
+            <a
+              class="focus-site"
+              href="https://vk.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="VK"
+              title="VK"
+              style="--site-bg: #ffffff; --icon-scale: 1"
+            >
+              <img src="/focus/favicons/vk.png" alt="" draggable="false" />
+            </a>
+          </div>
+        </div>
+
+        <p class="focus-caption">Фокус в расцветке «Казимир Малевич»</p>
+
+        <div class="designer-copy">
+          <p>
+            Я дизайнер, и мне физически не хватало места,<br />
+            куда можно сохранить визуальную идею так,<br />
+            чтобы она не мешались перед глазами,<br />
+            но всегда были под рукой.
+          </p>
+          <p>
+            Пользовавшись Линуксом я увидел<br />
+            что рабочее пространство можно разделять<br />
+            в зависимости от потребностей,<br />
+            тогда почему бы не разделить браузер?
+          </p>
+          <p>
+            Мы в нем проводим сотни часов,<br />
+            сегодня все приложения — web-версии<br />
+            основанные на хромиуме.
+          </p>
+          <p>
+            Если мы так привязаны к браузеру,<br />
+            почему бы не сделать его лучше?
+          </p>
+        </div>
+
+        <div class="spaces-head">
+          <p class="spaces-kicker">Три пространства под разные задачи</p>
+          <h2 class="spaces-title">Фокус — сайты «на каждый день»</h2>
+        </div>
+
+        <img
+          class="spaces-collage"
+          src="/focus/full/spaces-collage-2.jpg"
+          alt="Коллаж со скриншотами пространств Фокус, Фокус плюс и Облачка"
+          draggable="false"
+          loading="eager"
+          decoding="async"
+        />
+
+        <h2 class="clouds-title">
+          Облачка — живая доска для<br />
+          визуальных референсов и заметок
+        </h2>
+
+        <div class="clouds-shot">
+          <img
+            src="/focus/full/clouds-full.jpg"
+            alt="Скриншот доски Облачка с карточками-референсами"
+            draggable="false"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+        <div class="screen-fade screen-fade--clouds-top" aria-hidden="true"></div>
+        <div class="screen-fade screen-fade--clouds-bottom" aria-hidden="true"></div>
+
+        <p class="clouds-caption">
+          Сейчас моя доска выглядит вот так! На каждой картинке — ссылка. Я вижу для
+          чего она, вижу куда ведет, и зачем я её добавлял.
+        </p>
+
+        <h2 class="fp-title">
+          Фокус плюс — вместительное<br />
+          хранилище для работы и ресерча
+        </h2>
+
+        <div class="fp-shot">
+          <img
+            src="/focus/full/focusplus-full.jpg"
+            alt="Скриншот пространства Фокус плюс с сеткой сайтов"
+            draggable="false"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+        <div class="screen-fade screen-fade--fp-top" aria-hidden="true"></div>
+        <div class="screen-fade screen-fade--fp-bottom" aria-hidden="true"></div>
+
+        <div class="fp-annotations">
+          <p class="fp-note fp-note--search">можно установить разные поисковики</p>
+          <img class="fp-vector fp-vector--19" src="/focus/full/vector-19.svg" alt="" />
+          <img class="fp-vector fp-vector--20" src="/focus/full/vector-20.svg" alt="" />
+          <img class="fp-vector fp-vector--21" src="/focus/full/vector-21.svg" alt="" />
+          <img class="fp-vector fp-vector--22" src="/focus/full/vector-22.svg" alt="" />
+          <img class="fp-vector fp-vector--23" src="/focus/full/vector-23.svg" alt="" />
+          <img class="fp-vector fp-vector--24" src="/focus/full/vector-24.svg" alt="" />
+          <img class="fp-vector fp-vector--25" src="/focus/full/vector-25.svg" alt="" />
+          <img class="fp-vector fp-vector--26" src="/focus/full/vector-26.svg" alt="" />
+          <img class="fp-vector fp-vector--27" src="/focus/full/vector-27.svg" alt="" />
+
+          <p class="fp-number fp-number--24">24</p>
+          <p class="fp-note fp-note--sites">сайта внутри папки</p>
+          <p class="fp-number fp-number--72">72</p>
+          <p class="fp-note fp-note--cells">ячейки</p>
+
+          <p class="fp-number fp-number--24b">24</p>
+          <p class="fp-number fp-number--72b">72</p>
+          <p class="fp-number fp-number--1728">1728</p>
+          <p class="fp-note fp-note--total">сайтов доступно для сохранения</p>
+
+          <img
+            class="fp-small-shot"
+            src="/focus/full/focusplus-small.jpg"
+            alt=""
+            draggable="false"
+            loading="eager"
+            decoding="async"
+          />
+          <p class="fp-note fp-note--button">и все одной кнопкой....</p>
+        </div>
+
+        <section class="made">
+          <h2 class="made-title">Сделано искренне</h2>
+
+          <div class="made-col made-col--left">
+            <h3>1. Ручная база на 1000+ идеальных иконок</h3>
+            <p>
+              Стандартный способ забирать фавиконы сайтов часто превращает иконку в
+              размытое пятно или оставляет иконку на прозрачном фоне.
+            </p>
+            <p>
+              В «Фокус» встроена собранная вручную база из более чем
+              <strong>1000 популярных сайтов</strong> (<code>sites-db.js</code>).
+            </p>
+          </div>
+
+          <div class="made-col made-col--right">
+            <h3>2. Быстрее, чем стандартная вкладка Chrome</h3>
+            <p>
+              «Фокус» спроектирован так, чтобы загружать изображения на фоне и
+              видео-обои при открытии вкладки быстрее, чем другие расширения
+              подгружают... обычную картинку:
+            </p>
+            <p>
+              <strong>Ноль задержек при старте:</strong> чтение состояния происходит
+              синхронно в нулевом кадре за микросекунды, а базовая подложка
+              (<code>#191919</code>) полностью убирает неприятную белую вспышку
+              браузера.
+            </p>
+            <p>
+              <strong>Поиск без ожидания:</strong> сетевое соединение с поисковиком
+              (DNS + TLS) устанавливается в фоновые 350 мс, пока открывается анимация
+              поисковой строки. К моменту нажатия первой клавиши канал уже готов.
+            </p>
+          </div>
+
+          <div class="made-col made-col--privacy">
+            <h3>3. Приватность, локальность и бэкапы</h3>
+            <p>
+              <strong>Ваши данные принадлежат только вам:</strong> все ссылки, заметки
+              и картинки хранятся локально в вашем браузере. У «Фокуса» нет
+              собственных серверов, аналитических трекеров или скрытого сбора данных.
+            </p>
+            <p>
+              <strong>Бекапы:</strong> вы можете создавать бэкапы напрямую на свой
+              диск. Все ваши пространства, папки и заметки будут безопасно хранится в
+              .zip файле, который можно импортировать в любое время. между вашими
+              компьютерами под одной учетной записью.
+            </p>
+          </div>
+
+          <p class="made-detail">
+            Для каждого домена индивидуально подобраны цвет плитки, точный размер
+            логотипа, правильный путь (с учетом <code>www</code> и без него) и мягкий
+            объем за счет внутренних теней и градиентов.
+          </p>
+
+          <div class="made-icons made-icons--focus">
+            <img
+              class="made-icon"
+              src="/focus/full/icon-focus.png"
+              alt="Иконка Focus"
+              draggable="false"
+              loading="eager"
+            />
+            <img
+              class="made-focus-logo"
+              src="/focus/full/logo-focus-125.svg"
+              alt="Focus"
+              draggable="false"
+            />
+          </div>
+
+          <div class="made-icons made-icons--bezdari">
+            <img
+              class="made-icon"
+              src="/focus/full/icon-bezdari.png"
+              alt="Иконка Бездари"
+              draggable="false"
+              loading="eager"
+            />
+            <p class="made-bezdari-label">Бездари</p>
+          </div>
+        </section>
+
+        <section class="transparency">
+          <div class="transparency-copy">
+            <p>Если вам интересно...</p>
+            <p>&nbsp;</p>
+            <p>
+              как именно устроена архитектура расширения под капотом, за счет чего
+              достигается мгновенный отклик
+            </p>
+            <p>и как обрабатывается каждый байт в памяти браузера</p>
+            <p>
+              — я попытался подробно разобрать основные аспекты в отдельном документе:
+            </p>
+            <p>&nbsp;</p>
+            <p>
+              <a
+                href="https://github.com/l3payy/Focus/blob/main/TRANSPARENCY.md"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Читать Паспорт Прозрачности</a
+              >
+            </p>
+          </div>
+
+          <div class="final-buttons">
+            <a
+              class="focus-btn focus-btn--big"
+              href="https://chromewebstore.google.com/detail/focus/ocmkoiiknjiabbgkgkkfjdnnoblepckp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="focus-btn__icon"
+                src="/focus/full/chrome.png"
+                alt=""
+                draggable="false"
+              />
+              <span class="focus-btn__label">Chrome Web Store</span>
+            </a>
+            <img
+              class="final-emoji"
+              src="/focus/full/emoji-cool.jpg"
+              alt=""
+              draggable="false"
+              loading="eager"
+            />
+            <a
+              class="focus-btn focus-btn--big"
+              href="https://github.com/l3payy/Focus"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="focus-btn__icon"
+                src="/focus/full/github-65.svg"
+                alt=""
+                draggable="false"
+              />
+              <span class="focus-btn__label">Git Hub</span>
+            </a>
+          </div>
+
+          <img
+            class="bottom-cat"
+            src="/focus/full/bottom-cat.jpg"
+            alt="Кот в интернете"
+            draggable="false"
+            loading="eager"
+            decoding="async"
+          />
+        </section>
+      </main>
     </div>
 
-    <h2>What Focus does</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Focus and Focus+</h3>
-        <p>Keep a short list of daily sites in Focus and a larger, folder-based grid in Focus+. Drag icons into folders, reorder them, and keep the layout across screen sizes.</p>
-      </div>
-      <div class="card">
-        <h3>Cloud board</h3>
-        <p>Place images, notes and freehand drawings on a shared board. The board uses a fixed layout canvas so it looks consistent on different monitors.</p>
-      </div>
-      <div class="card">
-        <h3>Themes</h3>
-        <p>Choose color themes or image themes. Background images, accent colors and icon treatments are applied locally in your browser.</p>
-      </div>
-      <div class="card">
-        <h3>Local backups</h3>
-        <p>Save a ZIP archive with your settings, links, backgrounds and Cloud board content to your computer, and load it later when you need to restore.</p>
-      </div>
+    <div class="scrollbar" id="scrollbar" aria-hidden="true">
+      <div class="scrollbar__thumb" id="scrollbar-thumb"></div>
     </div>
 
-    <h2>Local backups</h2>
-    <p>Backups are optional and start only when you press “Save backup” in Focus settings. The browser opens a save dialog and Focus writes a ZIP archive to the location you choose. The archive contains your Focus settings, links, folders, background images and Cloud board content.</p>
-    <p>The file is saved on your computer and is not uploaded to the developer, Google or any other server. You can load the ZIP later with “Load backup” to restore your data. The developer has no access to the file.</p>
-
-    <h2>Privacy and permissions</h2>
-    <p>Focus has no analytics, no advertising and no developer servers. Your links, themes, backgrounds and Cloud board data stay in your browser. The extension uses network access for favicons and search queries you submit. Local backups are saved on your computer. See the <a href="/PRIVACY-1.7">Privacy Policy</a> for the full list of permissions and data handling.</p>
-    <p>Optional access to open tabs is requested only when you choose “Open tabs”; URLs and titles are saved locally and are not sent to the developer.</p>
-
-    <h2>Support</h2>
-    <p>Questions, bug reports and feature requests: <a href="mailto:lepayy@bk.ru">lepayy@bk.ru</a> or <a href="https://github.com/l3payy/Focus/issues">GitHub Issues</a>.</p>
-  </main>
-
-  <footer>
-    Focus is an independent Chrome extension. This page is public and does not require a login.
-  </footer>
-</div>
-</body>
+  </body>
 </html>
