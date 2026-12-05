@@ -1,0 +1,1 @@
+import{n as e,t}from"./click-burst-0-FDi6YC.js";e(1920,11908),document.querySelectorAll(`[data-placeholder="true"]`).forEach(e=>{e.addEventListener(`click`,e=>{e.preventDefault()})}),t();
