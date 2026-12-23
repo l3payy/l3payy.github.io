@@ -30,16 +30,17 @@
     />
     <link rel="preload" as="image" href="/images/454-2019-image-264.png" />
     <link rel="preload" as="image" href="/images/454-2098-image-298.png" />
-    <link rel="preload" as="image" href="/images/454-2100-image-263.png" />
+    <link rel="preload" as="image" href="/images/558-623-image-342.png" />
     <link rel="preload" as="image" href="/music/play.svg" type="image/svg+xml" />
     <link rel="preload" as="image" href="/music/pause.svg" type="image/svg+xml" />
     <style>html,body{background:#f6f6f6;margin:0}</style>
-    <script type="module" crossorigin src="/assets/index-DpAXOX8a.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/page-prefetch-mYxKyFkL.js">
-    <link rel="stylesheet" crossorigin href="/assets/page-prefetch-C08Ej4AY.css">
+    <script type="module" crossorigin src="/assets/index-Bo5i-3yC.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/page-prefetch-BNYDddN1.js">
+    <link rel="stylesheet" crossorigin href="/assets/page-prefetch-fDml_Bin.css">
   </head>
   <body>
     <header class="topbar" aria-label="Основная навигация">
+      <div class="topbar__fill" aria-hidden="true"></div>
       <nav class="topbar__tabs">
         <a class="tab tab--active" href="/" aria-current="page">Main</a>
         <a class="tab" href="/focus">focus</a>
@@ -47,11 +48,11 @@
         <a class="tab" href="#" data-placeholder="true">gonkus</a>
         <a class="tab" href="#" data-placeholder="true">reyohoho</a>
         <a class="tab" href="#" data-placeholder="true">other</a>
-        <a class="tab" href="#" data-placeholder="true">social</a>
       </nav>
       <div class="topbar__fill" aria-hidden="true"></div>
-      <span class="tab tab--dash" aria-hidden="true">———</span>
     </header>
+
+    <div class="screen-frame" aria-hidden="true"></div>
 
     <div class="viewport" id="viewport">
       <main class="page" id="page">
@@ -63,8 +64,8 @@
               draggable="false"
               fetchpriority="high"
             />
-            <span class="hero__burn-gradient hero__burn-gradient--right"></span>
             <span class="hero__burn-gradient hero__burn-gradient--bottom"></span>
+            <span class="hero__burn-gradient hero__burn-gradient--right"></span>
           </div>
 
           <a
@@ -79,6 +80,13 @@
               <span class="cta__label">написать</span>
             </span>
           </a>
+
+          <div class="hero__dodge" aria-hidden="true">
+            <div class="hero__dodge-inner">
+              <img src="/images/558-623-image-342.png" alt="" draggable="false" />
+              <span class="hero__dodge-fade"></span>
+            </div>
+          </div>
 
           <div class="hero__difference">
             <img
@@ -103,16 +111,6 @@
             draggable="false"
           />
 
-          <div class="hero__eye">
-            <img
-              src="/images/454-2100-image-263.png"
-              alt=""
-              draggable="false"
-              fetchpriority="high"
-            />
-            <span class="hero__eye-tint" aria-hidden="true"></span>
-          </div>
-
           <img
             class="hero__player-scribble"
             src="/svg/509-607-player-scribble.svg"
@@ -127,13 +125,13 @@
                 <span class="music__icon music__icon--play" aria-hidden="true"></span>
                 <span class="music__icon music__icon--pause" aria-hidden="true"></span>
               </button>
-              <p class="music__artist" data-music-artist>AZBUKA</p>
-              <p class="music__title" data-music-title>po polyam</p>
+              <p class="music__artist" data-music-artist>prodwhiteball, prodbyjane</p>
+              <p class="music__title" data-music-title>ural mountains</p>
             </div>
             <div class="music__cover">
               <img
                 src="/music/cover.webp"
-                alt="AZBUKA — po polyam"
+                alt="prodwhiteball, prodbyjane - ural mountains"
                 draggable="false"
               />
             </div>
@@ -154,12 +152,11 @@
 
           <div class="telegram__click">
             <span class="telegram__click-label" lang="zh">点击这里</span>
-            <img
-              class="telegram__arrow"
-              src="/svg/454-2247-arrow-click.svg"
-              alt=""
-              draggable="false"
-            />
+            <span class="telegram__arrow" aria-hidden="true">
+              <span class="telegram__arrow-rotor">
+                <img src="/svg/454-2247-arrow-click.svg" alt="" draggable="false" />
+              </span>
+            </span>
           </div>
 
           <img
@@ -175,14 +172,19 @@
             <span>viiibe</span>
             <span>coding</span>
           </h2>
-          <p class="vibe__tyt">tyt</p>
-
           <img
             class="vibe__photo"
             src="/images/454-2259-image-299.png"
             alt=""
             draggable="false"
             decoding="async"
+          />
+
+          <img
+            class="vibe__tyt"
+            src="/svg/563-679-tyt.svg"
+            alt=""
+            draggable="false"
           />
 
           <a
@@ -197,14 +199,23 @@
               <span class="cta__label">гитхаб</span>
             </span>
           </a>
+
+          <img
+            class="vibe__portrait"
+            src="/images/560-644-portrait.png"
+            alt=""
+            draggable="false"
+            decoding="async"
+          />
         </section>
 
-        <div class="vibe__texture" aria-hidden="true">
-          <img src="/images/454-2084-image-295.png" alt="" draggable="false" />
-          <span class="vibe__texture-fade"></span>
-        </div>
-
-        <div class="bottom__gradient" aria-hidden="true"></div>
+        <img
+          class="bottom__gradient"
+          src="/images/454-2264-rectangle-721.png"
+          alt=""
+          aria-hidden="true"
+          draggable="false"
+        />
 
         <img
           class="bottom__image"
@@ -222,36 +233,19 @@
           decoding="async"
         />
 
-        <img
-          class="bottom__vector"
-          src="/svg/454-2089-bottom-vector.svg"
-          alt=""
-          draggable="false"
-        />
+        <span class="bottom__star bottom__star--left" aria-hidden="true">
+          <img src="/images/566-762-image-349.png" alt="" draggable="false" />
+        </span>
+
+        <span class="bottom__star bottom__star--right" aria-hidden="true">
+          <img src="/images/566-762-image-349.png" alt="" draggable="false" />
+        </span>
       </main>
     </div>
 
     <div class="scrollbar" id="scrollbar" aria-hidden="true">
       <div class="scrollbar__thumb" id="scrollbar-thumb"></div>
     </div>
-
-    <svg class="inkbleed-defs" aria-hidden="true" focusable="false" width="0" height="0">
-      <defs>
-        <filter id="inkbleed-goo" x="-20%" y="-20%" width="140%" height="140%">
-          <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="blur" />
-          <feColorMatrix
-            in="blur"
-            type="matrix"
-            values="1 0 0 0 0
-                    0 1 0 0 0
-                    0 0 1 0 0
-                    0 0 0 40 -15"
-            result="goo"
-          />
-          <feComposite in="SourceGraphic" in2="goo" operator="atop" />
-        </filter>
-      </defs>
-    </svg>
 
   </body>
 </html>

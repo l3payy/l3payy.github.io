@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./page-prefetch-BNYDddN1.js";t(1920,11908),n(),document.querySelectorAll(`[data-placeholder="true"]`).forEach(e=>{e.addEventListener(`click`,e=>{e.preventDefault()})}),e();
