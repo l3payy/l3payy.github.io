@@ -1,6 +1,6 @@
 window.__MUSIC_TRACK__ = {
-  artist: 'prodwhiteball, prodbyjane',
-  title: 'ural mountains',
+  artist: 'Fontaines D.C.',
+  title: 'Starburster',
   src: '/music/track.mp3',
   cover: '/music/cover.webp',
 };
