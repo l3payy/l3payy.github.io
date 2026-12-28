@@ -5,18 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Лепай</title>
     <meta name="description" content="L3PAYY — portfolio. Design, code, experiments." />
-    <script src="/music/track.js"></script>
     <script>
       document.documentElement.style.setProperty(
         '--scale',
-        String(Math.min(1, window.innerWidth / 1920)),
+        String(Math.min(1, window.innerWidth / 1918)),
       );
     </script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
     <link
       rel="preload"
-      href="/fonts/DirtyStains.woff2"
+      href="/fonts/Crosner-Regular.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/IBMPlexMono-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/Unbounded-Black.woff2"
       as="font"
       type="font/woff2"
       crossorigin
@@ -28,285 +41,220 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="preload" as="image" href="/images/454-2019-image-264.png" />
-    <link rel="preload" as="image" href="/images/454-2098-image-298.png" />
-    <link rel="preload" as="image" href="/images/558-623-image-342.png" />
-    <link rel="preload" as="image" href="/music/play.svg" type="image/svg+xml" />
-    <link rel="preload" as="image" href="/music/pause.svg" type="image/svg+xml" />
-    <style>html,body{background:#f6f6f6;margin:0}</style>
-    <script type="module" crossorigin src="/assets/index-CoJ4CEQo.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/page-prefetch-BmiRY-JJ.js">
-    <link rel="stylesheet" crossorigin href="/assets/page-prefetch-BXdJkCdn.css">
+    <link
+      rel="preload"
+      href="/fonts/Gelasio-Italic-Variable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/golos.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style>html,body{background:#050505;margin:0}</style>
+    <script type="module" crossorigin src="/assets/index-D0NDUKCw.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/page-layout-De7EXU2h.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Cvdb2LqU.css">
   </head>
-  <body>
-    <header class="topbar" aria-label="Основная навигация">
-      <div class="topbar__fill" aria-hidden="true"></div>
-      <nav class="topbar__tabs">
-        <a class="tab tab--active" href="/" aria-current="page">Main</a>
-        <a class="tab" href="/focus">focus</a>
-        <a class="tab" href="#" data-placeholder="true"><span class="tab__label">aukus 5</span></a>
-        <a class="tab" href="#" data-placeholder="true"><span class="tab__label">gonkus</span></a>
-        <a class="tab" href="#" data-placeholder="true"><span class="tab__label">reyohoho</span></a>
-        <a class="tab" href="#" data-placeholder="true"><span class="tab__label">other</span></a>
-      </nav>
-      <div class="topbar__fill" aria-hidden="true"></div>
-    </header>
-
+  <body class="landing-body">
     <div class="screen-frame" aria-hidden="true"></div>
 
     <div class="viewport" id="viewport">
-      <main class="page" id="page">
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero__burn" aria-hidden="true">
+      <main class="page landing" id="page">
+        <div class="landing__glow" aria-hidden="true"></div>
+
+        <div class="avatar" aria-hidden="true">
+          <div class="avatar__clip">
             <img
-              src="/images/454-2019-image-264.png"
-              alt=""
-              draggable="false"
-              fetchpriority="high"
-            />
-            <span class="hero__burn-gradient hero__burn-gradient--bottom"></span>
-            <span class="hero__burn-gradient hero__burn-gradient--right"></span>
-          </div>
-
-          <a
-            class="cta cta--telegram hero__cta"
-            href="https://t.me/msvxdlss"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="cta__icon cta__icon--telegram" aria-hidden="true"></span>
-            <span class="cta__labels">
-              <span class="cta__label cta__label--cjk" lang="zh">要写</span>
-              <span class="cta__label">написать</span>
-            </span>
-          </a>
-
-          <div class="hero__dodge" aria-hidden="true">
-            <div class="hero__dodge-inner">
-              <img src="/images/558-623-image-342.png" alt="" draggable="false" />
-              <span class="hero__dodge-fade"></span>
-            </div>
-          </div>
-
-          <div class="hero__difference">
-            <img
+              class="avatar__img"
               src="/images/454-2098-image-298.png"
               alt=""
               draggable="false"
-              fetchpriority="high"
             />
           </div>
+          <span class="avatar__fade"></span>
+        </div>
 
-          <h1 class="hero__title" id="hero-title">
-            <span>privet</span>
-            <span>pomnish</span>
-            <span>my</span>
-            <span>kontaktirovali</span>
-          </h1>
+        <h1 class="landing__title">
+          <span>draw</span>
+          <span>interfaces</span>
+        </h1>
 
-          <svg
-            class="hero__shapes"
-            width="348"
-            height="348"
-            viewBox="0 0 348 348"
-            fill="none"
-            overflow="visible"
-            aria-hidden="true"
-            focusable="false"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              class="hero__star hero__star--first"
-              d="M286.411 186.862C175.051 191.811 161.827 199.32 118.41 281.943C136.305 198.158 128.906 189.709 24.8194 174.96C136.179 170.012 149.403 162.502 192.82 79.8799C174.926 163.664 182.352 172.114 286.411 186.862Z"
-              stroke="#C3FF00"
-              stroke-width="6"
-            />
-            <path
-              class="hero__star hero__star--second"
-              d="M323.181 114.095C273.187 116.316 267.264 119.712 247.776 156.781C255.808 119.197 252.488 115.369 205.758 108.757C255.745 106.537 261.703 103.189 281.184 66.0643C273.124 103.704 276.444 107.469 323.181 114.095Z"
-              stroke="#C3FF00"
-              stroke-width="6"
-            />
-          </svg>
+        <a
+          class="cta"
+          href="https://t.me/ngtmrss"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Написать в Telegram"
+        >
+          <span class="cta__icon" aria-hidden="true"></span>
+          <span class="cta__label cta__label--cjk" lang="zh">要写</span>
+          <span class="cta__label">телеграм</span>
+        </a>
 
-          <img
-            class="hero__player-scribble"
-            src="/svg/509-607-player-scribble.svg"
-            alt=""
-            draggable="false"
-          />
+        <img
+          class="stool"
+          src="/svg/639-667-stool.svg"
+          alt=""
+          aria-hidden="true"
+          draggable="false"
+        />
 
-          <section class="music" aria-label="Музыкальный плеер">
-            <span class="music__progress" aria-hidden="true"></span>
-            <div class="music__info">
-              <button class="music__toggle" type="button" aria-label="Play">
-                <span class="music__icon music__icon--play" aria-hidden="true"></span>
-                <span class="music__icon music__icon--pause" aria-hidden="true"></span>
-              </button>
-              <p class="music__artist" data-music-artist>Fontaines D.C.</p>
-              <p class="music__title" data-music-title>Starburster</p>
-            </div>
-            <div class="music__cover">
-              <img
-                src="/music/cover.webp"
-                alt="Fontaines D.C. - Starburster"
-                draggable="false"
-              />
-            </div>
-          </section>
-        </section>
+        <img
+          class="portrait"
+          src="/images/639-667-portrait.png"
+          alt="Портрет"
+          draggable="false"
+        />
 
-        <section class="telegram" aria-labelledby="telegram-title">
-          <div class="telegram__photo" aria-hidden="true">
-            <img src="/images/454-2244-image-268.png" alt="" draggable="false" />
-          </div>
-
-          <h2 class="telegram__title" id="telegram-title">
-            <a href="https://t.me/ngtmrss" target="_blank" rel="noopener noreferrer">
-              <span>my</span>
-              <span>telegram</span>
-            </a>
-          </h2>
-
-          <div class="telegram__click">
-            <span class="telegram__click-label" lang="zh">点击这里</span>
-            <span class="telegram__arrow" aria-hidden="true">
-              <span class="telegram__arrow-rotor">
-                <img src="/svg/454-2247-arrow-click.svg" alt="" draggable="false" />
-              </span>
-            </span>
-          </div>
-
-          <img
-            class="telegram__scribble"
-            src="/svg/454-2249-scribble-vector.svg"
-            alt=""
-            draggable="false"
-          />
-        </section>
-
-        <section class="vibe" aria-labelledby="vibe-title">
-          <h2 class="vibe__title" id="vibe-title">
-            <span>viiibe</span>
-            <span>coding</span>
-          </h2>
-          <img
-            class="vibe__photo"
-            src="/images/454-2259-image-299.png"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-
-          <img
-            class="vibe__stool"
-            src="/svg/573-603-stool.svg"
-            alt=""
-            aria-hidden="true"
-            draggable="false"
-          />
-
+        <nav class="projects" aria-label="Проекты">
+          <span class="project-meta project-meta--focus">opus magnum / chrome</span>
           <a
-            class="cta cta--github vibe__cta"
-            href="https://github.com/l3payy"
+            class="project-name project-name--focus"
+            href="https://chromewebstore.google.com/detail/focus/ocmkoiiknjiabbgkgkkfjdnnoblepckp"
             target="_blank"
             rel="noopener noreferrer"
+            >Focus</a
           >
-            <span class="cta__icon cta__icon--github" aria-hidden="true"></span>
-            <span class="cta__labels">
-              <span class="cta__label cta__label--cjk" lang="zh">吉特</span>
-              <span class="cta__label">гитхаб</span>
-            </span>
-          </a>
 
-          <img
-            class="vibe__portrait"
-            src="/images/560-644-portrait.png"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-        </section>
+          <span class="project-meta project-meta--aukus">twitch</span>
+          <a
+            class="project-name project-name--aukus"
+            href="#"
+            data-placeholder="true"
+            aria-disabled="true"
+            >aukus 5</a
+          >
 
-        <div class="bottom__gradient" aria-hidden="true"></div>
+          <span class="project-meta project-meta--gonkus">twitch</span>
+          <a
+            class="project-name project-name--gonkus"
+            href="#"
+            data-placeholder="true"
+            aria-disabled="true"
+            >gonkus</a
+          >
 
-        <section class="collage" id="collage" aria-label="Коллаж в конце страницы">
-          <img
-            class="collage__bg"
-            src="/images/573-611-image-349.png"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
+          <span class="project-meta project-meta--reyohoho">landing</span>
+          <a
+            class="project-name project-name--reyohoho"
+            href="#"
+            data-placeholder="true"
+            aria-disabled="true"
+            >reyohoho</a
+          >
 
-          <img
-            class="collage__item collage__item--350"
-            data-collage-id="image350"
-            src="/images/573-614-image-350.png"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
+          <span class="project-meta project-meta--other">behance</span>
+          <a
+            class="project-name project-name--other"
+            href="https://www.behance.net/lepayy"
+            target="_blank"
+            rel="noopener noreferrer"
+            >other</a
+          >
+        </nav>
 
-          <img
-            class="collage__item collage__item--351"
-            data-collage-id="image351"
-            src="/images/573-617-image-351.png"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-
-          <img
-            class="collage__item collage__item--620"
-            data-collage-id="image620"
-            src="/images/574-620-image.png"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-
-          <img
-            class="collage__item collage__item--621"
-            data-collage-id="image621"
-            src="/images/574-621-image.jpg"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-
-          <img
-            class="collage__item collage__item--622"
-            data-collage-id="image622"
-            src="/images/574-622-image.jpg"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-
-          <img
-            class="collage__item collage__item--619"
-            data-collage-id="image619"
-            src="/images/574-619-image.jpg"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-
-          <img
-            class="collage__item collage__item--624"
-            data-collage-id="image624"
-            src="/images/574-624-image-352.png"
-            alt=""
-            draggable="false"
-            decoding="async"
-          />
-        </section>
+        <footer class="landing__footer">
+          <span class="landing__copy">©</span>
+          <span class="landing__year" id="landing-year">2026</span>
+        </footer>
       </main>
     </div>
 
-    <div class="scrollbar" id="scrollbar" aria-hidden="true">
-      <div class="scrollbar__thumb" id="scrollbar-thumb"></div>
+    <div class="player-dock" id="player-dock" aria-label="Музыкальный плеер">
+      <div class="player-wrap" id="player-wrap">
+        <canvas class="player-wave" id="player-wave" aria-hidden="true"></canvas>
+        <div class="player glass" id="player">
+          <button
+            class="player__btn player__btn--prev is-hidden"
+            id="player-prev"
+            type="button"
+            aria-label="Предыдущий трек"
+            aria-hidden="true"
+            tabindex="-1"
+          >
+            <svg class="icon icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-prev"></use>
+            </svg>
+          </button>
+          <button
+            class="player__btn player__btn--toggle"
+            id="player-toggle"
+            type="button"
+            aria-label="Воспроизвести"
+          >
+            <svg class="icon player__icon-play" viewBox="0 0 32 32" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-play"></use>
+            </svg>
+            <svg class="icon player__icon-pause" viewBox="0 0 32 32" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-pause"></use>
+            </svg>
+          </button>
+          <button
+            class="player__btn player__btn--next"
+            id="player-next"
+            type="button"
+            aria-label="Следующий трек"
+          >
+            <svg class="icon icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-next"></use>
+            </svg>
+          </button>
+          <div class="player__cover-wrap">
+            <img
+              class="player__cover"
+              id="player-cover"
+              src="/music/covers/slykt-zhuravli.jpg"
+              alt=""
+              draggable="false"
+            />
+          </div>
+          <div class="player__meta" id="player-meta">
+            <div class="player__title" id="player-title">Журавли</div>
+            <div class="player__artist" id="player-artist">SLYKT</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="volume" id="volume">
+        <div class="volume__backdrop" aria-hidden="true">
+          <span class="volume__fill"></span>
+        </div>
+        <div class="volume__glass glass" id="volume-glass">
+          <span class="volume__icon" aria-hidden="true">
+            <svg class="volume__icon-svg" data-volume-icon="small" viewBox="0 0 32 32">
+              <use href="/svg/player/icons.svg#ico-volume-small"></use>
+            </svg>
+            <svg class="volume__icon-svg" data-volume-icon="loud" viewBox="0 0 32 32">
+              <use href="/svg/player/icons.svg#ico-volume-loud"></use>
+            </svg>
+            <svg class="volume__icon-svg" data-volume-icon="muted" viewBox="0 0 32 32">
+              <use href="/svg/player/icons.svg#ico-volume-muted"></use>
+            </svg>
+          </span>
+          <div
+            class="volume__slider"
+            id="volume-slider"
+            role="slider"
+            tabindex="0"
+            aria-label="Громкость"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="60"
+          >
+            <div class="volume__track">
+              <div class="volume__level"></div>
+              <div class="volume__thumb"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <audio id="player-audio" preload="metadata"></audio>
     </div>
 
   </body>
