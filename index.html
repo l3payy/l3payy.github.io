@@ -56,9 +56,9 @@
       crossorigin
     />
     <style>html,body{background:#050505;margin:0}</style>
-    <script type="module" crossorigin src="/assets/index-D0NDUKCw.js"></script>
+    <script type="module" crossorigin src="/assets/index-Ds1vV910.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/page-layout-De7EXU2h.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-Cvdb2LqU.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-Cc0StVFp.css">
   </head>
   <body class="landing-body">
     <div class="screen-frame" aria-hidden="true"></div>
@@ -204,7 +204,12 @@
               <use href="/svg/player/icons.svg#ico-next"></use>
             </svg>
           </button>
-          <div class="player__cover-wrap">
+          <button
+            class="player__cover-wrap"
+            id="player-cover-btn"
+            type="button"
+            aria-label="Открыть плеер"
+          >
             <img
               class="player__cover"
               id="player-cover"
@@ -212,7 +217,7 @@
               alt=""
               draggable="false"
             />
-          </div>
+          </button>
           <div class="player__meta" id="player-meta">
             <div class="player__title" id="player-title">Журавли</div>
             <div class="player__artist" id="player-artist">SLYKT</div>
@@ -256,6 +261,108 @@
 
       <audio id="player-audio" preload="metadata"></audio>
     </div>
+
+    <section class="fullplayer" id="fullplayer" aria-label="Плеер" aria-hidden="true">
+      <div class="fullplayer__glow" aria-hidden="true"></div>
+
+      <button class="fullplayer__minimize glass" id="fullplayer-minimize" type="button">
+        Свернуть
+      </button>
+
+      <div class="fullplayer__center" id="fullplayer-center">
+        <img
+          class="fullplayer__cover"
+          id="fullplayer-cover"
+          src="/music/covers/slykt-zhuravli.jpg"
+          alt=""
+          draggable="false"
+        />
+        <div class="fullplayer__meta" id="fullplayer-meta">
+          <div class="fullplayer__title" id="fullplayer-title">Журавли</div>
+          <div class="fullplayer__artist" id="fullplayer-artist">SLYKT</div>
+        </div>
+        <div class="fullplayer__timeline">
+          <span class="fullplayer__time fullplayer__time--current is-hidden" id="fullplayer-current">0:00</span>
+          <div
+            class="fullplayer__progress"
+            id="fullplayer-progress"
+            role="slider"
+            tabindex="0"
+            aria-label="Позиция трека"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <div class="fullplayer__progress-fill" id="fullplayer-progress-fill"></div>
+            <div class="fullplayer__progress-thumb" aria-hidden="true"></div>
+          </div>
+          <span class="fullplayer__time fullplayer__time--duration" id="fullplayer-duration">0:00</span>
+        </div>
+        <div class="fullplayer__controls">
+          <button
+            class="fullplayer__btn fullplayer__btn--prev"
+            id="fullplayer-prev"
+            type="button"
+            aria-label="Предыдущий трек"
+          >
+            <svg class="icon icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-prev"></use>
+            </svg>
+          </button>
+          <button
+            class="fullplayer__btn fullplayer__btn--toggle"
+            id="fullplayer-toggle"
+            type="button"
+            aria-label="Воспроизвести"
+          >
+            <svg class="icon fp-icon-play" viewBox="0 0 32 32" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-play"></use>
+            </svg>
+            <svg class="icon fp-icon-pause" viewBox="0 0 32 32" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-pause"></use>
+            </svg>
+          </button>
+          <button
+            class="fullplayer__btn fullplayer__btn--next"
+            id="fullplayer-next"
+            type="button"
+            aria-label="Следующий трек"
+          >
+            <svg class="icon icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+              <use href="/svg/player/icons.svg#ico-next"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="fullplayer__volume">
+        <span class="fullplayer__volume-icon" aria-hidden="true">
+          <svg class="fullplayer__volume-svg" data-fp-volume-icon="small" viewBox="0 0 32 32">
+            <use href="/svg/player/icons.svg#ico-volume-small"></use>
+          </svg>
+          <svg class="fullplayer__volume-svg" data-fp-volume-icon="loud" viewBox="0 0 32 32">
+            <use href="/svg/player/icons.svg#ico-volume-loud"></use>
+          </svg>
+          <svg class="fullplayer__volume-svg" data-fp-volume-icon="muted" viewBox="0 0 32 32">
+            <use href="/svg/player/icons.svg#ico-volume-muted"></use>
+          </svg>
+        </span>
+        <div
+          class="fullplayer__volume-slider"
+          id="fullplayer-volume"
+          role="slider"
+          tabindex="0"
+          aria-label="Громкость"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="60"
+        >
+          <div class="fullplayer__volume-fill"></div>
+          <div class="fullplayer__volume-thumb" aria-hidden="true"></div>
+        </div>
+        <span class="fullplayer__volume-value" id="fullplayer-volume-value">60%</span>
+      </div>
+    </section>
 
   </body>
 </html>
