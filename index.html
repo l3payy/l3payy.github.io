@@ -22,10 +22,30 @@
     <meta name="twitter:description" content="L3PAYY — portfolio. Design, code, experiments." />
     <meta name="twitter:image" content="https://l3payy.github.io/og-preview.png" />
     <script>
-      document.documentElement.style.setProperty(
-        '--scale',
-        String(Math.min(1, window.innerWidth / 1920)),
-      );
+      (function () {
+        var root = document.documentElement;
+        var ua = navigator.userAgent || '';
+        var uaMobile = Boolean(navigator.userAgentData && navigator.userAgentData.mobile);
+        var phoneUa =
+          uaMobile ||
+          /iPhone|iPod|Windows Phone|IEMobile|BlackBerry|Opera Mini/i.test(ua) ||
+          (/Android/i.test(ua) && /Mobile/i.test(ua));
+        var coarse = window.matchMedia('(pointer: coarse)').matches;
+        var noHover = window.matchMedia('(hover: none)').matches;
+        var touch =
+          (navigator.maxTouchPoints || 0) > 0 || 'ontouchstart' in window;
+        var handheld = coarse && noHover && touch;
+        var vw = window.innerWidth || root.clientWidth || 402;
+        var vh = window.innerHeight || root.clientHeight || 800;
+        var narrowViewport = vw <= 767;
+        var compactTouch = handheld && Math.min(vw, vh) <= 600;
+        var isMobile =
+          narrowViewport || (phoneUa && (handheld || coarse || touch)) || compactTouch;
+        root.classList.toggle('is-mobile', isMobile);
+        var designWidth = isMobile ? 402 : 1920;
+        var scale = isMobile ? vw / designWidth : Math.min(1, vw / designWidth);
+        root.style.setProperty('--scale', String(scale));
+      })();
     </script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
@@ -72,9 +92,9 @@
       crossorigin
     />
     <style>html,body{background:#050505;margin:0}</style>
-    <script type="module" crossorigin src="/assets/index-4g8ZDGVe.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/page-layout-De7EXU2h.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-DholR6VT.css">
+    <script type="module" crossorigin src="/assets/index-DApztqyh.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/page-layout-njxx0b3W.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-ASHY8J35.css">
   </head>
   <body class="landing-body">
     <div class="viewport" id="viewport">
